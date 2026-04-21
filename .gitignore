@@ -1,0 +1,19 @@
+# Build artifacts
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.lib
+*.exp
+*.dll
+
+# Benchmark outputs
+*.csv
+
+# Generated benchmark datasets
+dataset_*MiB.bin
+dataset_evict_*MiB.bin
+
+# Temporary write-case copies
+tmp_write_cases/
+
